@@ -1,248 +1,195 @@
-# Arbaaz Baig A. | Software Engineer
 
-\<div align="center">
+<div align="center">
+  
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F172A,50:2563EB,100:7C3AED&text=Arbaaz%20Baig%20A&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Flutter%20%7C%20MERN%20%7C%20AI%20and%20LLM&descAlignY=55"/>
 
-\<!-- ANIMATED HEADER -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=800\&lines=Software+Engineer+at+Ladera+Technology;Flutter+Developer+%7C+MERN+Stack;AI+%26+LLM+Applications;RAG+Pipelines+%7C+Pinecone+%7C+Groq+API;Open+to+Opportunities+in+Dubai+%F0%9F%87%A6%F0%9F%87%AA)](https://git.io/typing-svg)
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F172A,40:1D4ED8,75:6366F1,100:9333EA&text=Arbaaz%20Baig%20A.&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20%7C%20AI%20Applications&descAlignY=57&descSize=19](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:0F172A,40:1D4ED8,75:6366F1,100:9333EA\&text=Arbaaz%20Baig%20A.\&fontSize=58\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Software%20Engineer%20%7C%20Full%20Stack%20%7C%20AI%20Applications\&descAlignY=57\&descSize=19)"/>
+<br/>
 
-\<!-- TYPING ANIMATION -->
+<a href="mailto:arbaazbaig98@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/arbaaz-baig-84b0782a6/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://personal-portfolio-alpha-snowy-69.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/TZ-ArbaazBaig">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=50&lines=Software+Engineer+at+Ladera+Technology;Building+Full+Stack+Web+Applications;React+%7C+TypeScript+%7C+Node.js;Backend+Services+%7C+Microservices;Exploring+AI%2C+LLMs+%26+RAG+Pipelines](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=850\&height=50\&lines=Software+Engineer+at+Ladera+Technology;Building+Full+Stack+Web+Applications;React+%7C+TypeScript+%7C+Node.js;Backend+Services+%7C+Microservices;Exploring+AI%2C+LLMs+%26+RAG+Pipelines)" alt="Typing SVG"/>
-\</a>
+<br/><br/>
 
-\<br/>
+<img src="https://komarev.com/ghpvc/?username=TZ-ArbaazBaig&style=for-the-badge&color=6366f1" alt="profile views"/>
 
-\<!-- SOCIAL LINKS -->
-
-\<a href="mailto\:arbaazbaig98\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/arbaaz-baig-84b0782a6/](https://www.linkedin.com/in/arbaaz-baig-84b0782a6/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="[https://personal-portfolio-alpha-snowy-69.vercel.app/](https://personal-portfolio-alpha-snowy-69.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/TZ-ArbaazBaig](https://github.com/TZ-ArbaazBaig)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=TZ-ArbaazBaig&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=TZ-ArbaazBaig\&style=for-the-badge\&color=6366f1\&label=PROFILE+VIEWS)"/>
-
-\</div>
+</div>
 
 ---
 
 ## 💫 About Me
 
-\<img align="right" alt="Coding Animation" width="320" src="[https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif](https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif)"/>
+<img align="right" alt="coding" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-I'm a **Software Engineer at Ladera Technology**, passionate about building web applications, backend services and AI-powered products.
+* 💼 Software Engineer at **Ladera Technology**
+* 📱 Flutter Developer with production app development experience
+* 🌐 Full Stack Developer — MERN Stack
+* 🤖 Experienced in building AI-powered applications and RAG pipelines
+* 🧠 Worked with **Pinecone, Groq API, Gemini API & LLM applications**
+* ⚡ Experienced with REST APIs, authentication, databases and backend development
+* 🎓 MCA — B.S. Abdur Rahman Crescent Institute (**82%**)
+* 📍 Chennai, India  →  Dubai 🇦🇪 open to relocation
+* 💬 Ask me about **Flutter, MERN, AI applications, RAG pipelines**
+* 📫 [arbaazbaig98@gmail.com](mailto:arbaazbaig98@gmail.com)
 
-- 💼 Software Engineer at **Ladera Technology**
-- 🌐 Full Stack Development with React and TypeScript
-- ⚙️ Backend development with Node.js and Express.js
-- 🗄️ Working with MongoDB, aggregation pipelines and databases
-- 🔗 Experience with REST APIs, webhooks and microservices
-- 🔐 Authentication, authorization and RBAC
-- 🤖 Exploring AI applications, LLMs and RAG architectures
-- 📱 Previous experience in Flutter mobile development
-- 🎓 MCA — B.S. Abdur Rahman Crescent Institute (**82%**)
-- 📍 Chennai, India | Open to opportunities in India and Dubai
-
-\<br clear="right"/>
-
----
-
-## 💼 Professional Experience
-
-### Software Engineer — Ladera Technology
-
-**August 2026 – Present**
-
-Working on full-stack application development and backend services in a microservices-based environment.
-
-- Developing frontend features using **React and TypeScript**.
-- Building and maintaining backend services using **Node.js and Express.js**.
-- Working with **MongoDB schemas, queries and aggregation pipelines**.
-- Contributing to billing workflows, credit notes and financial modules.
-- Implementing and maintaining webhooks and synchronization jobs.
-- Working with role-based access control and application permissions.
-- Troubleshooting cross-service issues and improving application workflows.
-- Contributing to onboarding, offboarding and timesheet-related features.
+<br clear="right"/>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/TZ-ArbaazBaig/interview_prep](https://github.com/TZ-ArbaazBaig/interview_prep)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig&repo=interview_prep&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig\&repo=interview_prep\&theme=tokyonight\&hide_border=true\&border_radius=12)"/>
-\</a>
-\<a href="[https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI](https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig&repo=Slayer_Gemini_AI&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig\&repo=Slayer_Gemini_AI\&theme=tokyonight\&hide_border=true\&border_radius=12)"/>
-\</a>
+<a href="https://interview-prep-nine-zeta.vercel.app">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig&repo=interview_prep&theme=tokyonight&hide_border=true&border_radius=10"/>
+</a>
 
-\</div>
+<a href="https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=TZ-ArbaazBaig&repo=Slayer_Gemini_AI&theme=tokyonight&hide_border=true&border_radius=10"/>
+</a>
 
-### 🤖 1. InterviewPrep AI
+</div>
 
-**AI-Powered Interview Preparation Platform**
+<br/>
 
-`React` `Node.js` `Express.js` `MongoDB` `Pinecone` `Groq API` `Clerk`
+### 🤖 InterviewPrep AI
 
-- Built a full-stack AI-powered interview preparation platform.
-- Implemented a Retrieval-Augmented Generation (RAG) pipeline.
-- Integrated **Pinecone** for vector storage and semantic search.
-- Used **Groq API** for LLM-powered responses and evaluation.
-- Implemented authentication using Clerk.
-- Developed REST APIs using Node.js and Express.js.
-- Used MongoDB for application data management.
+> `react` `node.js` `mongodb` `pinecone` `groq api` `clerk` `express.js`
 
-\<div align="center">
+* Full-stack AI-powered interview preparation platform
+* Built an end-to-end **RAG pipeline** for intelligent interview assistance
+* Vector search powered by **Pinecone**
+* LLM-powered evaluation and responses using **Groq API**
+* End-to-end authentication and role-based access using **Clerk**
+* RESTful backend built with **Node.js & Express.js**
+* MongoDB used for application data management
+* [Live Demo →](https://interview-prep-nine-zeta.vercel.app)
 
-\<a href="[https://interview-prep-nine-zeta.vercel.app](https://interview-prep-nine-zeta.vercel.app)">
-\<img src="[https://img.shields.io/badge/Live_Demo-6366F1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live_Demo-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/TZ-ArbaazBaig/interview_prep](https://github.com/TZ-ArbaazBaig/interview_prep)">
-\<img src="[https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+### 📱 Slayer Gemini AI
 
-\</div>
+> `flutter` `dart` `gemini api`
 
-### 📱 2. Slayer Gemini AI
-
-**AI-Powered Cross-Platform Mobile Application**
-
-`Flutter` `Dart` `Google Gemini API` `Provider`
-
-- Developed an AI-powered mobile application using Flutter and Dart.
-- Integrated Google Gemini API for AI-generated responses.
-- Implemented state management using Provider.
-- Structured the application for maintainability.
-- Built responsive and user-friendly mobile interfaces.
-
-\<div align="center">
-
-\<a href="[https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI](https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI)">
-\<img src="[https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-6366F1?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\</div>
+* Cross-platform AI mobile application
+* Real-time AI responses using **Google Gemini API**
+* Built with **Flutter & Dart**
+* Clean Architecture for maintainable application structure
+* Provider state management
+* Responsive and user-friendly mobile UI
+* [GitHub →](https://github.com/TZ-ArbaazBaig/Slayer_Gemini_AI)
 
 ---
 
-## ⚡ Tech Stack & Tools
+## ⚡ Tech Stack
 
-### Frontend Development
+<div align="center">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css](https://skillicons.dev/icons?i=react,ts,js,html,css)"/>
-\</p>
+**Mobile Development**
 
-### Backend Development
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)"/>
-\</p>
+**Web — MERN Stack**
 
-### Mobile Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase](https://skillicons.dev/icons?i=flutter,dart,firebase)"/>
-\</p>
+**Languages**
 
-### Databases
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)"/>
-\</p>
+**AI & LLM**
 
-### AI & LLM Technologies
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq_API-FF6B35?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge\&logo=google\&logoColor=white)
 
-\<p>
-\<img src="[https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge\&logo=pinecone\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Groq_API-FF6B35?style=for-the-badge](https://img.shields.io/badge/Groq_API-FF6B35?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>
-\</p>
+**Backend & Database**
 
-### Programming Languages
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=javascript,typescript,dart,java](https://skillicons.dev/icons?i=javascript,typescript,dart,java)"/>
-\</p>
+**Tools**
 
-### Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,docker](https://skillicons.dev/icons?i=git,github,postman,vscode,docker)"/>
-\</p>
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=TZ-ArbaazBaig&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=TZ-ArbaazBaig\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=12\&count_private=true\&include_all_commits=true)"/>
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TZ-ArbaazBaig&layout=compact&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/top-langs/?username=TZ-ArbaazBaig\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=12)"/>
-
-\<br/>\<br/>
-
-\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=TZ-ArbaazBaig&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-streak-stats.herokuapp.com/?user=TZ-ArbaazBaig\&theme=tokyonight\&hide_border=true\&border_radius=12)"/>
-
-\</div>
+</div>
 
 ---
 
-## 📈 Contribution Activity
+## 📊 GitHub Stats
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=TZ-ArbaazBaig&theme=tokyo-night&hide_border=true&border_radius=12&area=true](https://github-readme-activity-graph.vercel.app/graph?username=TZ-ArbaazBaig\&theme=tokyo-night\&hide_border=true\&border_radius=12\&area=true)"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=TZ-ArbaazBaig&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TZ-ArbaazBaig&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
 
-\<br/>\<br/>
+<br/>
 
-\<!-- CONTRIBUTION SNAKE ANIMATION -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=TZ-ArbaazBaig&theme=tokyonight&hide_border=true&border_radius=10"/>
 
-\<img width="100%" src="[https://raw.githubusercontent.com/TZ-ArbaazBaig/TZ-ArbaazBaig/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/TZ-ArbaazBaig/TZ-ArbaazBaig/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+</div>
 
-\</div>
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TZ-ArbaazBaig&theme=tokyo-night&hide_border=true&border_radius=10"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TZ-ArbaazBaig/TZ-ArbaazBaig/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
 
 ---
 
 ## 🎓 Education & Certifications
 
-| Degree | Institution                          |    Year   |    Score   |
-| :----- | :----------------------------------- | :-------: | :--------: |
-| MCA    | B.S. Abdur Rahman Crescent Institute | 2022–2024 |   **82%**  |
+| Degree | Institute                            | Year      | Score      |
+| ------ | ------------------------------------ | --------- | ---------- |
+| MCA    | B.S. Abdur Rahman Crescent Institute | 2022–2024 | **82%**    |
 | BCA    | The New College, Chennai             | 2019–2022 | **78.89%** |
 
 **Certifications**
 
-- SQL (Basic) — HackerRank
-- Frontend Developer (React) — HackerRank
-- Java Training — Spoken Tutorial, IIT Bombay
+* SQL (Basic) — HackerRank
+* Frontend Developer (React) — HackerRank
+* Java Training — Spoken Tutorial, IIT Bombay
 
 ---
 
-## 🤝 Let's Connect
+<div align="center">
 
-\<div align="center">
+**Actively looking · Flutter · MERN · AI & LLM · India & Dubai 🇦🇪**
 
-I'm always interested in connecting with developers, exploring new technologies and building meaningful software.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,50:2563EB,100:0F172A&section=footer"/>
 
-\<a href="mailto\:arbaazbaig98\@gmail.com"> \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/> \</a> \<a href="[https://www.linkedin.com/in/arbaaz-baig-84b0782a6/](https://www.linkedin.com/in/arbaaz-baig-84b0782a6/)"> \<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-**Software Engineer · Full Stack Development · Backend Engineering · AI Applications**
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=130&color=0:9333EA,40:6366F1,75:2563EB,100:0F172A&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=130\&color=0:9333EA,40:6366F1,75:2563EB,100:0F172A\&section=footer)"/>
-
-\</div>
+</div>
